@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Data + model artifacts
+data/
+checkpoints/
+*.pt
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

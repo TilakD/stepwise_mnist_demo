@@ -1,0 +1,5 @@
+max_versions = 8
+atomic_bundle_max = 3
+judge_retries = 2
+gate_strictness = "strict"
+agent = "copilot"
